@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu – Le Cocoa Patisserie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/le-cocoa-menu.css"/>
+</head>
+<body>
+
+<div class="top-bar">Upto Rs. 200 OFF on your First Order &nbsp;·&nbsp; T&amp;C apply</div>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Le <span>Cocoa</span> Patisserie</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="GUILT-FREE_INDULGENCE.html">Guilt-Free Indulgence</a></li>
+      <li><a href="index.html#contact-us">Contact Us</a></li>
+        <li><a href="index.html#find-us">Find Us</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="order.html" class="btn-login">Order Now</a>
+    </div>
+  </nav>
+</header>
+
+<div class="breadcrumb">Home &rsaquo; Products &rsaquo; <span id="breadcrumb-active">Cakes</span></div>
+
+<div class="page-body">
+
+  <aside class="sidebar">
+    <h2>Categories</h2>
+    <div class="cat-item active" onclick="showCategory('cakes', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/736x/5e/ae/21/5eae219d3ed53e09af597f703e04b134.jpg" alt="Cakes"/>
+      <span class="cat-name">Cakes</span>
+    </div>
+    <div class="cat-item" onclick="showCategory('brownies', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/1200x/b2/2c/25/b22c2539c30e31e607def95f969446af.jpg" alt="Brownies"/>
+      <span class="cat-name">Brownies</span>
+    </div>
+    <div class="cat-item" onclick="showCategory('breads', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/736x/10/5a/a2/105aa216193627fb6443d2babc457fe4.jpg" alt="Breads"/>
+      <span class="cat-name">Breads</span>
+    </div>
+    <div class="cat-item" onclick="showCategory('tarts', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/736x/85/2f/89/852f898c37fb1f60e0b0b0323c3813e7.jpg" alt="Tarts"/>
+      <span class="cat-name">Tarts</span>
+    </div>
+    <div class="cat-item" onclick="showCategory('croissants', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/736x/90/ba/58/90ba5820295b1100e31c0a604f8e83c3.jpg" alt="Croissants & Muffins"/>
+      <span class="cat-name">Croissants &amp; Muffins</span>
+    </div>
+    <div class="cat-item" onclick="showCategory('waffles', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/736x/98/9b/b2/989bb2eea61c0972e952befc03ac9495.jpg" alt="Waffles"/>
+      <span class="cat-name">Waffles</span>
+    </div>
+    <div class="cat-item" onclick="showCategory('pancakes', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/736x/3b/c7/14/3bc71453ba6773a647af9124bb82ee12.jpg" alt="Pancakes & Pudding"/>
+      <span class="cat-name">Pancakes &amp; Pudding</span>
+    </div>
+    <div class="cat-item" onclick="showCategory('biscuits', this)">
+      <img class="cat-thumb" src="https://i.pinimg.com/736x/95/e5/24/95e524c473e6ce09a37d07efeb2f4c5a.jpg" alt="Biscuits & Cookies"/>
+      <span class="cat-name">Biscuits, Cookies &amp; Crackers</span>
+    </div>
+  </aside>
+
+  <div class="divider-line"></div>
+
+  <main class="content">
+
+    <!-- CAKES -->
+    <div class="category-panel active" id="panel-cakes">
+      <div class="cat-hero"><div class="cat-hero-emoji">🎂🍰</div><div class="cat-hero-text"><h1>CAKES</h1><p>Any celebration is incomplete without cake! Handcrafted creations, a treat to the eyes and taste buds.</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/5e/ae/21/5eae219d3ed53e09af597f703e04b134.jpg" alt="Chocolate Truffle Cake"/><button class="add-btn" onclick="addCart(this,'Chocolate Truffle Cake',720)">ADD</button></div><div class="card-info"><h3>Chocolate Truffle Cake</h3><p>Rich dark chocolate layers with ganache</p><div class="price"><span class="rupee">₹</span> 720</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/50/ed/af/50edaf43ae3d6e2ba775bd1b68fab7e5.jpg" alt="Cherry Cheese Cake"/><button class="add-btn" onclick="addCart(this,'Cherry Cheese Cake',550)">ADD</button></div><div class="card-info"><h3>Cherry Cheese Cake</h3><p>Luscious cheesecake draped in cherry blossom silk</p><div class="price"><span class="rupee">₹</span> 550</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/d8/28/65/d82865fe89749b5382cfbbf38183e446.jpg" alt="Fresh Fruit Cake"/><button class="add-btn" onclick="addCart(this,'Fresh Fruit Cake',780)">ADD</button></div><div class="card-info"><h3>Fresh Fruit Cake</h3><p>Seasonal fruits nestled on a cloud of whipped ivory</p><div class="price"><span class="rupee">₹</span> 780</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/06/75/9a/06759a925dea119b5beffce4faf5ff11.jpg" alt="Mango Cheese Cake"/><button class="add-btn" onclick="addCart(this,'Mango Cheese Cake',650)">ADD</button></div><div class="card-info"><h3>Mango Cheese Cake</h3><p>Creamy cheesecake topped with fresh mango chunks</p><div class="price"><span class="rupee">₹</span> 650</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/d6/02/c3/d602c33ad9463f2f98a83d94d7a6830f.jpg" alt="Blueberry Cheesecake"/><button class="add-btn" onclick="addCart(this,'Blueberry Cheesecake',820)">ADD</button></div><div class="card-info"><h3>Blueberry Cheesecake</h3><p>Creamy cheesecake with blueberry compote</p><div class="price"><span class="rupee">₹</span> 820</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/63/ce/84/63ce84cf5b948ecf95304a25ce8b5834.jpg" alt="Strawberry Cake"/><button class="add-btn" onclick="addCart(this,'Strawberry Cake',900)">ADD</button></div><div class="card-info"><h3>Strawberry Cake</h3><p>Soft sponge layers kissed with strawberry satin frosting</p><div class="price"><span class="rupee">₹</span> 900</div></div></div>
+      </div>
+    </div>
+
+    <!-- BROWNIES -->
+    <div class="category-panel" id="panel-brownies">
+      <div class="cat-hero"><div class="cat-hero-emoji">🍫🍪</div><div class="cat-hero-text"><h1>BROWNIES</h1><p>Where it all began! Best enjoyed with a scoop of ice cream or devoured as is.</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/b2/2c/25/b22c2539c30e31e607def95f969446af.jpg" alt="Ice Cream Bliss Brownie"/><button class="add-btn" onclick="addCart(this,'Ice Cream Bliss Brownie',160)">ADD</button></div><div class="card-info"><h3>Ice Cream Bliss Brownie</h3><p>Fudgy brownie crowned with vanilla cloud & cherry drizzle</p><div class="price"><span class="rupee">₹</span> 160</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/4c/af/b3/4cafb31fbf18444ffcda788e404ac59d.jpg" alt="Walnut Brownie"/><button class="add-btn" onclick="addCart(this,'Walnut Brownie',120)">ADD</button></div><div class="card-info"><h3>Walnut Brownie</h3><p>Fudgy brownie loaded with crunchy walnut gems</p><div class="price"><span class="rupee">₹</span> 120</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/07/62/18/076218e81b8a816074a3d3f7080a509b.jpg" alt="Strawberry Brownie"/><button class="add-btn" onclick="addCart(this,'Strawberry Brownie',145)">ADD</button></div><div class="card-info"><h3>Strawberry Brownie</h3><p>Dark chocolate brownie layered with fresh strawberry silk</p><div class="price"><span class="rupee">₹</span> 145</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/a1/b3/85/a1b385e4ffd662993a2cbb5e91cdf297.jpg" alt="Belgian Brownie"/><button class="add-btn" onclick="addCart(this,'Belgian Brownie',130)">ADD</button></div><div class="card-info"><h3>Belgian Brownie</h3><p>Intense dark chocolate, crispy top</p><div class="price"><span class="rupee">₹</span> 130</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/b1/6b/55/b16b55bc20ce625e76c9f3bae4e8fc8a.jpg" alt="Caramel Swirl Brownie"/><button class="add-btn" onclick="addCart(this,'Caramel Swirl Brownie',150)">ADD</button></div><div class="card-info"><h3>Caramel Swirl Brownie</h3><p>Chewy brownie kissed with golden caramel ribbons</p><div class="price"><span class="rupee">₹</span> 150</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/82/a1/d6/82a1d6e156133ead5e5612c34c2379ac.jpg" alt="Brooklyn Chocochip Brownie"/><button class="add-btn" onclick="addCart(this,'Brooklyn Chocochip Brownie',155)">ADD</button></div><div class="card-info"><h3>Brooklyn Chocochip Brownie</h3><p>Crunchy Oreo pieces inside fudgy brownie</p><div class="price"><span class="rupee">₹</span> 155</div></div></div>
+      </div>
+    </div>
+
+    <!-- BREADS -->
+    <div class="category-panel" id="panel-breads">
+      <div class="cat-hero"><div class="cat-hero-emoji">🍞</div><div class="cat-hero-text"><h1>BREADS</h1><p>"If you're in Paris and want to try excellent French bread, a stop at a Tunisian chef's bakery is a must."</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/10/5a/a2/105aa216193627fb6443d2babc457fe4.jpg" alt="Sourdough Bread"/><button class="add-btn" onclick="addCart(this,'Sourdough Bread',200)">ADD</button></div><div class="card-info"><h3>Sourdough Bread</h3><p>Naturally fermented with a golden crispy crust & soft ivory crumb</p><div class="price"><span class="rupee">₹</span> 200</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/ec/94/20/ec942008490d84a75fb6c5707adb1c2f.jpg" alt="Focaccia Bread"/><button class="add-btn" onclick="addCart(this,'Focaccia Bread',160)">ADD</button></div><div class="card-info"><h3>Focaccia Bread</h3><p>Fluffy Italian flatbread kissed with rosemary & roasted tomato jewels</p><div class="price"><span class="rupee">₹</span> 160</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/64/47/59/6447594991f172e4facb52a7a092b5cb.jpg" alt="Garlic Herb Bread"/><button class="add-btn" onclick="addCart(this,'Garlic Herb Bread',120)">ADD</button></div><div class="card-info"><h3>Garlic Herb Bread</h3><p>Buttery golden loaf drizzled with garlic & fresh herb whisper</p><div class="price"><span class="rupee">₹</span> 120</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/82/14/3f/82143f8a14d6388a5cd090ccc471c9bd.jpg" alt="Bagel Bread"/><button class="add-btn" onclick="addCart(this,'Bagel Bread',180)">ADD</button></div><div class="card-info"><h3>Bagel Bread</h3><p>Soft pull-apart crown melting with herb butter satin & chive silk</p><div class="price"><span class="rupee">₹</span> 180</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/34/c5/af/34c5af4ffcfd1178260be618393d7cec.jpg" alt="Baguette Bread"/><button class="add-btn" onclick="addCart(this,'Baguette Bread',170)">ADD</button></div><div class="card-info"><h3>Baguette Bread</h3><p>Classic French golden baton with a crackling crust & airy cloud</p><div class="price"><span class="rupee">₹</span> 170</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/64/1e/f4/641ef4b21bd934eb490f4ee4f2447d9b.jpg" alt="Rye Bread"/><button class="add-btn" onclick="addCart(this,'Rye Bread',190)">ADD</button></div><div class="card-info"><h3>Rye Bread</h3><p>Dense rustic rye loaf with a hearty crust & earthy grain soul</p><div class="price"><span class="rupee">₹</span> 190</div></div></div>
+      </div>
+    </div>
+
+    <!-- TARTS -->
+    <div class="category-panel" id="panel-tarts">
+      <div class="cat-hero"><div class="cat-hero-emoji">🥮</div><div class="cat-hero-text"><h1>TARTS</h1><p>"An elegant creation fit for royalty — we'd call it The Queen's Apple Tart!"</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/85/2f/89/852f898c37fb1f60e0b0b0323c3813e7.jpg" alt="Lemon Tart"/><button class="add-btn" onclick="addCart(this,'Lemon Tart',180)">ADD</button></div><div class="card-info"><h3>Lemon Tart</h3><p>Zesty lemon silk nestled in buttery crust with vanilla cloud</p><div class="price"><span class="rupee">₹</span> 180</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/7d/d1/81/7dd181ef6199d4d26f9d38a2e737e45a.jpg" alt="Strawberry Tart"/><button class="add-btn" onclick="addCart(this,'Strawberry Tart',90)">ADD</button></div><div class="card-info"><h3>Strawberry Tart</h3><p>Crisp golden shell filled with fresh strawberry & berry velvet</p><div class="price"><span class="rupee">₹</span> 90</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/80/67/c9/8067c9625e03f99f0c51dafe22132d0a.jpg" alt="Blueberry Tart"/><button class="add-btn" onclick="addCart(this,'Blueberry Tart',220)">ADD</button></div><div class="card-info"><h3>Blueberry Tart</h3><p>Lavender blueberry satin swirled in a crisp pastry shell</p><div class="price"><span class="rupee">₹</span> 220</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/25/1d/98/251d9833ff3766a55c94e2a1924d6f49.jpg" alt="Pistachio Tart"/><button class="add-btn" onclick="addCart(this,'Pistachio Tart',200)">ADD</button></div><div class="card-info"><h3>Pistachio Tart</h3><p>Emerald pistachio silk swirled with crushed pistachio jewels</p><div class="price"><span class="rupee">₹</span> 200</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/b9/45/af/b945af0de62c00a7a8e0c4718739bef7.jpg" alt="Caramel Tart"/><button class="add-btn" onclick="addCart(this,'Caramel Tart',190)">ADD</button></div><div class="card-info"><h3>Caramel Tart</h3><p>Golden caramel satin topped with ivory mousse & petal crown</p><div class="price"><span class="rupee">₹</span> 190</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/14/bc/be/14bcbe348b544cd7b30fbf67006d3a75.jpg" alt="Belgian Tart"/><button class="add-btn" onclick="addCart(this,'Belgian Tart',100)">ADD</button></div><div class="card-info"><h3>Belgian Tart</h3><p>Dark Belgian chocolate with roasted hazelnut gems</p><div class="price"><span class="rupee">₹</span> 100</div></div></div>
+      </div>
+    </div>
+
+    <!-- CROISSANTS & MUFFINS -->
+    <div class="category-panel" id="panel-croissants">
+      <div class="cat-hero"><div class="cat-hero-emoji">🥐🧁</div><div class="cat-hero-text"><h1>CROISSANTS &amp; MUFFINS</h1><p>You can't buy happiness, but you can buy croissants — and that's kind of the same thing.</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/90/ba/58/90ba5820295b1100e31c0a604f8e83c3.jpg" alt="Pain Au Chocolat"/><button class="add-btn" onclick="addCart(this,'Pain Au Chocolat',90)">ADD</button></div><div class="card-info"><h3>Pain Au Chocolat</h3><p>Flaky buttery layers wrapped around dark chocolate satin ribbon</p><div class="price"><span class="rupee">₹</span> 90</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/3e/ca/e7/3ecae7ddcaff7218a65d7a650788d7fd.jpg" alt="Pistachio Croissant"/><button class="add-btn" onclick="addCart(this,'Pistachio Croissant',100)">ADD</button></div><div class="card-info"><h3>Pistachio Croissant</h3><p>Golden flaky shell filled with emerald pistachio silk & nut jewels</p><div class="price"><span class="rupee">₹</span> 100</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/bd/c9/35/bdc935ea456cc961ced5c3c6af9f795c.jpg" alt="Smoked Trout Croissant"/><button class="add-btn" onclick="addCart(this,'Smoked Trout Croissant',110)">ADD</button></div><div class="card-info"><h3>Smoked Trout Croissant</h3><p>Crispy croissant layered with smoked trout & herb velvet filling</p><div class="price"><span class="rupee">₹</span> 110</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/48/b3/b5/48b3b5b450bbd53f42772aa0eb5554e5.jpg" alt="Blueberry Crumble Muffin"/><button class="add-btn" onclick="addCart(this,'Blueberry Crumble Muffin',95)">ADD</button></div><div class="card-info"><h3>Blueberry Crumble Muffin</h3><p>Soft muffin bursting with blueberry jewels & golden crumble crown</p><div class="price"><span class="rupee">₹</span> 95</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/4f/61/58/4f6158f5f1fa889389645e749feede74.jpg" alt="Choco Chip Muffin"/><button class="add-btn" onclick="addCart(this,'Choco Chip Muffin',120)">ADD</button></div><div class="card-info"><h3>Choco Chip Muffin</h3><p>Fluffy golden muffin studded with dark chocolate chip gems</p><div class="price"><span class="rupee">₹</span> 120</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/c6/06/79/c606792e1214f4e87bdb24c464a39bb1.jpg" alt="Raspberry Muffin"/><button class="add-btn" onclick="addCart(this,'Raspberry Muffin',105)">ADD</button></div><div class="card-info"><h3>Raspberry Muffin</h3><p>Oat-crowned muffin hiding a ruby raspberry jewel at its heart</p><div class="price"><span class="rupee">₹</span> 105</div></div></div>
+      </div>
+    </div>
+
+    <!-- WAFFLES -->
+    <div class="category-panel" id="panel-waffles">
+      <div class="cat-hero"><div class="cat-hero-emoji">🧇</div><div class="cat-hero-text"><h1>WAFFLES</h1><p>Are you a waffle? Because we're stuck on you like syrup on a Sunday morning.</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/98/9b/b2/989bb2eea61c0972e952befc03ac9495.jpg" alt="Raspberry Waffle"/><button class="add-btn" onclick="addCart(this,'Raspberry Waffle',180)">ADD</button></div><div class="card-info"><h3>Raspberry Waffle</h3><p>Crispy golden waffle swirled with raspberry & strawberry silk</p><div class="price"><span class="rupee">₹</span> 180</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/ba/f8/3e/baf83e425cd0dcf317515063c640595c.jpg" alt="Maple Waffle"/><button class="add-btn" onclick="addCart(this,'Maple Waffle',220)">ADD</button></div><div class="card-info"><h3>Maple Waffle</h3><p>Crispy golden waffle kissed with warm maple amber drizzle</p><div class="price"><span class="rupee">₹</span> 220</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/7f/b8/82/7fb882c82242569d91a8a6c2d85e45af.jpg" alt="Strawberry Waffle"/><button class="add-btn" onclick="addCart(this,'Strawberry Waffle',240)">ADD</button></div><div class="card-info"><h3>Strawberry Waffle</h3><p>Stack of golden waffles crowned with fresh strawberry velvet</p><div class="price"><span class="rupee">₹</span> 240</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/2c/d7/ea/2cd7ea6040d6b609add634d256696ab6.jpg" alt="Rocky Road Waffle"/><button class="add-btn" onclick="addCart(this,'Rocky Road Waffle',250)">ADD</button></div><div class="card-info"><h3>Rocky Road Waffle</h3><p>Rich chocolate waffle topped with vanilla cloud & dark drizzle</p><div class="price"><span class="rupee">₹</span> 250</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/59/b8/7a/59b87a9cc258ede002a4f942607de3e2.jpg" alt="Red Velvet Waffle"/><button class="add-btn" onclick="addCart(this,'Red Velvet Waffle',230)">ADD</button></div><div class="card-info"><h3>Red Velvet Waffle</h3><p>Crimson velvet stack draped in ivory silk & fresh berry jewels</p><div class="price"><span class="rupee">₹</span> 230</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/4c/e1/05/4ce105dabf2051e488079faefd59b32b.jpg" alt="Nutella Waffle"/><button class="add-btn" onclick="addCart(this,'Nutella Waffle',260)">ADD</button></div><div class="card-info"><h3>Nutella Waffle</h3><p>Warm folded waffle filled with hazelnut chocolate satin within</p><div class="price"><span class="rupee">₹</span> 260</div></div></div>
+      </div>
+    </div>
+
+    <!-- PANCAKES & PUDDING -->
+    <div class="category-panel" id="panel-pancakes">
+      <div class="cat-hero"><div class="cat-hero-emoji">🥞🍮</div><div class="cat-hero-text"><h1>PANCAKES &amp; PUDDING</h1><p>"I'm just a dough-nut in a world full of pastries." In the world of bread and pastries, magic happens.</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/3b/c7/14/3bc71453ba6773a647af9124bb82ee12.jpg" alt="Blueberry Pancake"/><button class="add-btn" onclick="addCart(this,'Blueberry Pancake',110)">ADD</button></div><div class="card-info"><h3>Blueberry Pancake</h3><p>Fluffy golden stack drizzled with honey amber & wild berry jewels</p><div class="price"><span class="rupee">₹</span> 110</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/55/3f/56/553f5679912299daf26ff4144c072268.jpg" alt="Biscoff Pancake"/><button class="add-btn" onclick="addCart(this,'Biscoff Pancake',140)">ADD</button></div><div class="card-info"><h3>Biscoff Pancake</h3><p>Warm pancake stack dusted with biscoff crumble & caramel satin</p><div class="price"><span class="rupee">₹</span> 140</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/e7/df/92/e7df923298988f06f2c3bdc223e965da.jpg" alt="Chocolate Chip Pancake"/><button class="add-btn" onclick="addCart(this,'Chocolate Chip Pancake',160)">ADD</button></div><div class="card-info"><h3>Chocolate Chip Pancake</h3><p>Soft stacked rounds kissed with dark chocolate drizzle & chip gems</p><div class="price"><span class="rupee">₹</span> 160</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/6e/c2/59/6ec2591f6fd6c73da9a72b60f3d465c3.jpg" alt="Zesty Lemon Pudding"/><button class="add-btn" onclick="addCart(this,'Zesty Lemon Pudding',100)">ADD</button></div><div class="card-info"><h3>Zesty Lemon Pudding</h3><p>Silky ivory pudding crowned with citrus amber & dried orange jewel</p><div class="price"><span class="rupee">₹</span> 100</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/94/24/f5/9424f520b819998f2b354bb1f629c3eb.jpg" alt="Berry Cheese Pudding"/><button class="add-btn" onclick="addCart(this,'Berry Cheese Pudding',130)">ADD</button></div><div class="card-info"><h3>Berry Cheese Pudding</h3><p>Ivory cheesecake draped in ruby berry velvet & wild fruit jewels</p><div class="price"><span class="rupee">₹</span> 130</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/f4/3c/90/f43c908cbc17e6094c35494b115c81cd.jpg" alt="Cocoa Pudding"/><button class="add-btn" onclick="addCart(this,'Cocoa Pudding',120)">ADD</button></div><div class="card-info"><h3>Cocoa Pudding</h3><p>Rich cocoa dome glazed in dark chocolate satin & golden petal crown</p><div class="price"><span class="rupee">₹</span> 120</div></div></div>
+      </div>
+    </div>
+
+    <!-- BISCUITS & COOKIES -->
+    <div class="category-panel" id="panel-biscuits">
+      <div class="cat-hero"><div class="cat-hero-emoji">🍪🍘</div><div class="cat-hero-text"><h1>BISCUITS, COOKIES &amp; CRACKERS</h1><p>Handcrafted guilt-free indulgences that are a treat to the eyes and also the taste buds.</p></div></div>
+      <div class="product-grid">
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/95/e5/24/95e524c473e6ce09a37d07efeb2f4c5a.jpg" alt="Choco Almond Cookie"/><button class="add-btn" onclick="addCart(this,'Choco Almond Cookie',300)">ADD</button></div><div class="card-info"><h3>Choco Almond Cookie</h3><p>Deep dark chocolate cookie melting with rich ganache satin</p><div class="price"><span class="rupee">₹</span> 300</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/a3/d9/dc/a3d9dc83541551d639ea9d0780bb456a.jpg" alt="Ragi Crackers"/><button class="add-btn" onclick="addCart(this,'Ragi Crackers',310)">ADD</button></div><div class="card-info"><h3>Ragi Crackers</h3><p>Crispy ragi triangles served with a blush pink dipping velvet</p><div class="price"><span class="rupee">₹</span> 310</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/736x/25/9d/b8/259db8ae5e0a3328a9aa1699603682bc.jpg" alt="Chocolate Coated Biscuit"/><button class="add-btn" onclick="addCart(this,'Chocolate Coated Biscuit',320)">ADD</button></div><div class="card-info"><h3>Chocolate Coated Biscuit</h3><p>Golden biscuit draped in dark chocolate silk & almond jewels</p><div class="price"><span class="rupee">₹</span> 320</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/de/5a/dc/de5adcfd4b269b5745d97562cffd1836.jpg" alt="Schoko-Cheesecake Cookie"/><button class="add-btn" onclick="addCart(this,'Schoko-Cheesecake Cookie',280)">ADD</button></div><div class="card-info"><h3>Schoko-Cheesecake Cookie</h3><p>Fudgy chocolate cookie swirled with golden cheesecake ribbon</p><div class="price"><span class="rupee">₹</span> 280</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/9a/d1/f3/9ad1f39c4223fbbd0948fc558afe1485.jpg" alt="Butter Crackers"/><button class="add-btn" onclick="addCart(this,'Butter Crackers',290)">ADD</button></div><div class="card-info"><h3>Butter Crackers</h3><p>Golden butter squares kissed with herbs & sea salt whisper</p><div class="price"><span class="rupee">₹</span> 290</div></div></div>
+        <div class="card"><div class="veg-dot"></div><div class="img-wrap"><img src="https://i.pinimg.com/1200x/88/f7/11/88f71182e6efbed51411a464273ff8cc.jpg" alt="Kunafa Biscuit"/><button class="add-btn" onclick="addCart(this,'Kunafa Biscuit',150)">ADD</button></div><div class="card-info"><h3>Kunafa Biscuit</h3><p>Soft cookie crowned with pistachio jewels & matcha satin</p><div class="price"><span class="rupee">₹</span> 150</div></div></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- ── CART STRIP ── -->
+<div class="cart-strip" id="cart-strip">
+  <div class="cart-strip-left">
+    <div class="cart-strip-badge" id="strip-count">0</div>
+    <span class="cart-strip-label" id="strip-names">–</span>
+    <span class="cart-strip-price" id="strip-total">₹0</span>
+  </div>
+  <div class="cart-strip-right">
+    <button class="btn-view-cart" onclick="openOrderPage()">View Cart</button>
+    <button class="btn-order-now" onclick="openOrderPage()">Order Now →</button>
+  </div>
+</div>
+
+<footer>
+  © 2026 <span>Le Cocoa Patisserie</span> Pvt. Ltd. &nbsp;·&nbsp; All rights reserved. &nbsp;·&nbsp; contact@LeCocoa.in &nbsp;·&nbsp; +91 8182-881881
+</footer>
+
+
+<script src="java/le-cocoa-menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guilt-Free Indulgence – Le Cocoa Patisserie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/guilt-free-styles.css"/>
+</head>
+<body>
+
+  <!-- ── Top Bar ── -->
+  <div class="top-bar">Upto Rs. 200 OFF on the First Order &nbsp;·&nbsp; T&amp;C apply.</div>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">Le Cocoa Patisserie</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html#about">About Us</a></li>
+      <li><a href="#sugar-free">Products</a></li>
+      <li><a href="index.html#find-us">Find Us</a></li>
+      <li><a href="index.html#contact-us">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="index.html" class="btn-back">← Back to Home</a>
+      <button class="btn-dark-mode" id="darkToggle" onclick="toggleDark()" title="Toggle Dark Mode">🌙</button>
+    </div>
+  </nav>
+
+  <!-- ── Image Slider ── -->
+  <div class="slider">
+    <div class="slides" id="slides">
+
+      <div class="slide">
+        <img src="C:\Users\Sanyam Jindal\Downloads\ChatGPT Image May 2, 2026, 08_08_02 PM.png" alt="Chocolates"/>
+        <div class="slide-text">
+          <h1>So many ways to fall for chocolate!</h1>
+          <p>Our New Chocolate Range Is Now Live</p>
+          <button>Order Now</button>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="C:\Users\Sanyam Jindal\Downloads\ChatGPT Image May 2, 2026, 08_40_06 PM.png" alt="Cakes"/>
+        <div class="slide-text">
+          <h1>Freshly Baked Just for You!</h1>
+          <p>Explore Our Baked Collection</p>
+          <button>Order Now</button>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="https://i.pinimg.com/1200x/16/e4/dc/16e4dc837c0b961dc0de6272340f89fc.jpg" alt="Pastries"/>
+        <div class="slide-text">
+          <h1>Delicious Treats Every Day!</h1>
+          <p>Visit Your Nearest Le Cocoa</p>
+          <button>Find Us</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Slider Dots -->
+  <div class="dots" id="slider-dots">
+    <button class="active" onclick="go(0)"></button>
+    <button onclick="go(1)"></button>
+    <button onclick="go(2)"></button>
+  </div>
+
+  <!-- ── Hero Description ── -->
+  <section class="section-describe">
+    <h1>Guilt-Free Indulgence</h1>
+    <div class="diamonds">◆ ◆ ◆ ◆ ◆</div>
+    <p>Indulge without the guilt! Our specially crafted range celebrates the joy of baking without compromise — every bite is designed to delight your taste buds while honouring your health choices.</p>
+    <p>Whether you're avoiding sugar, eggs, or looking to boost your protein intake, our bakers have perfected recipes that are just as decadent, moist, and flavourful as the originals.</p>
+    <div class="badges">
+      <a href="#sugar-free" class="badge">Sugar Free</a>
+      <a href="#Eggless" class="badge">Eggless</a>
+      <a href="#Protein" class="badge">Protein</a>
+    </div>
+  </section>
+
+  <!-- ── Sugar Free Cakes ── -->
+  <section class="photo-section" id="sugar-free">
+    <div class="section-inner">
+      <div class="section-label">
+        <div class="section-label-line"></div>
+        <span class="leaf">🍬</span>
+        <h2>Sugar Free Cakes</h2>
+        <span class="leaf">🍬</span>
+        <div class="section-label-line"></div>
+      </div>
+      <div class="photo-grid">
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/736x/5e/ae/21/5eae219d3ed53e09af597f703e04b134.jpg" alt="Chocolate Truffle"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Chocolate Truffle</span>
+            <button class="btn-add" onclick="addCart(this, 'SF Chocolate Truffle', 649)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/1200x/06/75/9a/06759a925dea119b5beffce4faf5ff11.jpg" alt="Mango Cheesecake"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Mango Cheesecake</span>
+            <button class="btn-add" onclick="addCart(this, 'SF Mango Cheesecake', 699)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/1200x/63/ce/84/63ce84cf5b948ecf95304a25ce8b5834.jpg" alt="Strawberry Delight"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Strawberry Delight</span>
+            <button class="btn-add" onclick="addCart(this, 'SF Strawberry Delight', 599)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/1200x/d6/02/c3/d602c33ad9463f2f98a83d94d7a6830f.jpg" alt="Blueberry Bliss"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Blueberry Bliss</span>
+            <button class="btn-add" onclick="addCart(this, 'SF Blueberry Bliss', 649)">ADD</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Eggless Cakes ── -->
+  <section class="photo-section" id="Eggless">
+    <div class="section-inner">
+      <div class="section-label">
+        <div class="section-label-line"></div>
+        <span class="leaf">🥚</span>
+        <h2>Eggless Cakes</h2>
+        <span class="leaf">🥚</span>
+        <div class="section-label-line"></div>
+      </div>
+      <div class="photo-grid">
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/1200x/d8/28/65/d82865fe89749b5382cfbbf38183e446.jpg" alt="Fresh Fruit Cake"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Fresh Fruit Cake</span>
+            <button class="btn-add" onclick="addCart(this, 'EL Fresh Fruit Cake', 549)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/736x/50/ed/af/50edaf43ae3d6e2ba775bd1b68fab7e5.jpg" alt="Cherry Cheesecake"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Cherry Cheesecake</span>
+            <button class="btn-add" onclick="addCart(this, 'EL Cherry Cheesecake', 599)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/1200x/49/9b/33/499b33091a69020fe4f18af82e56ae5a.jpg" alt="Vanilla Dream"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Vanilla Dream</span>
+            <button class="btn-add" onclick="addCart(this, 'EL Vanilla Dream', 499)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/736x/4d/14/97/4d14975df0b81c12ec338223a8341ef1.jpg" alt="Red Velvet"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Red Velvet</span>
+            <button class="btn-add" onclick="addCart(this, 'EL Red Velvet', 579)">ADD</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Protein Cakes ── -->
+  <section class="photo-section" id="Protein">
+    <div class="section-inner">
+      <div class="section-label">
+        <div class="section-label-line"></div>
+        <span class="leaf">💪</span>
+        <h2>Protein Cakes</h2>
+        <span class="leaf">💪</span>
+        <div class="section-label-line"></div>
+      </div>
+      <div class="photo-grid">
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/736x/a1/c3/c8/a1c3c8962102f50618fcf06698c9395a.jpg" alt="Choco Protein Cake"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Choco Protein Cake</span>
+            <button class="btn-add" onclick="addCart(this, 'Choco Protein Cake', 749)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/1200x/b2/38/18/b23818101a649f4732d0994056682911.jpg" alt="Vanilla Protein Cake"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Vanilla Protein Cake</span>
+            <button class="btn-add" onclick="addCart(this, 'Vanilla Protein Cake', 699)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/736x/f4/6f/f8/f46ff85bf33daac2543b707fe9b9c6c9.jpg" alt="Almond Boost Cake"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Almond Boost Cake</span>
+            <button class="btn-add" onclick="addCart(this, 'Almond Boost Cake', 779)">ADD</button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="img-wrap">
+            <img src="https://i.pinimg.com/1200x/16/e9/62/16e962ac910d29caf0e3c3bda4248201.jpg" alt="Berry Protein Cake"/>
+            
+          </div>
+          <div class="card-footer">
+            <span class="card-name">Berry Protein Cake</span>
+            <button class="btn-add" onclick="addCart(this, 'Berry Protein Cake', 729)">ADD</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA Strip ── -->
+  <section class="cta-strip">
+    <h2>Pre Order Now!</h2>
+    <p>To pre-order, call us at +91 8182-881881 or write to us at contact@lecocoa.in</p>
+    <div class="cta-buttons">
+      <a href="tel:+918182881881"       class="btn-cta">📞 Call Now</a>
+      <a href="mailto:contact@lecocoa.in" class="btn-cta outline">✉️ Email Us</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-grid">
+
+      <div class="logo-box">
+        <div class="brand">Le Cocoa</div>
+        <div class="tagline">Patisserie · Bakery · Chocolaterie · Café</div>
+      </div>
+
+      <nav class="nav-col">
+        <ul>
+          <li><a href="index.html#about">Our Story</a></li>
+          <li><a href="index.html#products">Our Products</a></li>
+          <li><a href="GUILT-FREE INDULGENCE.html">Guilt-Free</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">CSR</a></li>
+        </ul>
+      </nav>
+
+      <nav class="nav-col">
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Nutritional Info</a></li>
+          <li><a href="#">Corporate Gifting</a></li>
+        </ul>
+      </nav>
+
+      <div class="contact-col">
+        <div class="contact-item"><span>📞</span> +91 8182-881881</div>
+        <div class="contact-item"><span>✉️</span> contact@LeCocoa.in</div>
+        <div class="social-icons">
+          <a href="#" title="YouTube">▶</a>
+          <a href="#" title="Instagram">◎</a>
+          <a href="#" title="Facebook">f</a>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div>
+          <p class="label">Sign up for updates</p>
+          <div class="email-form">
+            <input type="email" placeholder="Enter your email..."/>
+            <button>Sign Up</button>
+          </div>
+        </div>
+        <p class="stores-text">
+          <strong>OUR STORES</strong> – Agra | Ahmedabad | Ambala | Bengaluru | Bhopal | Chandigarh | Chennai | Delhi | Gurgaon | Hyderabad | Jaipur | Lucknow | Mumbai | Pune | <a href="#" class="store-link">Vadodara</a> | Varanasi
+        </p>
+        <p class="disclaimer">
+          <strong>FRANCHISE DISCLAIMER</strong> – Le Cocoa Patisserie does not offer any franchise, dealership or distributorship opportunities. Any claim to the contrary is unauthorised and fraudulent.
+        </p>
+      </div>
+
+    </div>
+    <div class="footer-bottom">© 2026 Le Cocoa Patisserie Pvt. Ltd. All rights reserved.</div>
+  </footer>
+
+  <!-- ── Sticky Cart Strip ── -->
+  <div class="cart-strip" id="cartStrip">
+    <div class="cart-strip-left">
+      <span class="cart-strip-icon">🛒</span>
+      <div class="cart-strip-info">
+        <span id="cartCount">0 items</span>
+        <span class="cart-strip-sep">·</span>
+        <span id="cartTotal">Rs. 0</span>
+      </div>
+      <div class="cart-items-preview" id="cartPreview"></div>
+    </div>
+    <button class="cart-strip-order" onclick="goToOrder()">Order Now →</button>
+  </div>
+
+  <!-- ── Scripts ── -->
+  <script src="java/guilt-free-app.js"></script>
+
+</body>
+</html>

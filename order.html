@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Order – Le Cocoa Patisserie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+
+</head>
+<body>
+
+<!-- ─── NAVBAR ─────────────────────────────────────────────────────────────── -->
+<nav class="navbar">
+  <a href="javascript:history.back()" class="nav-back">← Back</a>
+  <span class="nav-logo">Le Cocoa Patisserie</span>
+</nav>
+
+<!-- ─── MAIN PAGE ───────────────────────────────────────────────────────────── -->
+<div class="page-wrap">
+
+  <!-- ════ LEFT COLUMN ════ -->
+  <div class="left-col">
+
+    <!-- 1. ITEMS ADDED -->
+    <div class="card">
+      <div class="card-head">
+        <span>🛒</span>
+        <h2>Items Added</h2>
+      </div>
+      <div class="card-body">
+
+        <!-- Cart items rendered by JS -->
+        <div id="cart-list"></div>
+
+        <div class="item-actions">
+          <button class="btn-ghost" onclick="openAddItems()">+ Add More Items</button>
+        </div>
+
+      </div>
+    </div><!-- /card items -->
+
+
+    <!-- 4. COUPONS & OFFERS -->
+    <div class="card">
+      <div class="card-head">
+        <span>🏷️</span>
+        <h2>Coupon &amp; Offers</h2>
+      </div>
+      <div class="card-body">
+        <div class="coupon-chips">
+          <div class="coupon-chip" onclick="fillCoupon('WELCOME200')">🎁 WELCOME200 <span class="chip-off">₹200 OFF</span></div>
+          <div class="coupon-chip" onclick="fillCoupon('COCOA10')">🍫 COCOA10 <span class="chip-off">10% OFF</span></div>
+          <div class="coupon-chip" onclick="fillCoupon('FIRST50')">✨ FIRST50 <span class="chip-off">₹50 OFF</span></div>
+        </div>
+        <div class="coupon-row">
+          <input class="fi coupon-inp" id="coupon-input" type="text" placeholder="Enter coupon code"/>
+          <button class="btn-apply" onclick="applyCoupon()">APPLY</button>
+        </div>
+        <div class="coupon-msg" id="coupon-msg"></div>
+      </div>
+    </div><!-- /card coupon -->
+
+  </div><!-- /left-col -->
+
+  <!-- ════ RIGHT COLUMN — BILL ════ -->
+  <div class="bill-panel">
+
+    <!-- Bill Details -->
+    <div class="bcard">
+      <div class="bcard-head"><h3>🧾 Bill Details</h3></div>
+      <div class="bcard-body">
+        <div class="b-row"><span>Item Total</span>        <span class="bval" id="b-sub">₹0</span></div>
+        <div class="b-row"><span>Packaging Charges</span> <span class="bval" id="b-pack">₹11</span></div>
+        <div class="b-row"><span>GST (Govt. Taxes)</span> <span class="bval" id="b-tax">₹0</span></div>
+        <div class="b-row disc" id="b-disc-row" style="display:none;">
+          <span>🎉 Coupon Discount</span>
+          <span class="bval" id="b-disc">–₹0</span>
+        </div>
+        <div class="b-row grand"><span>Grand Total</span>  <span class="bval" id="b-grand">₹11</span></div>
+      </div>
+    </div>
+
+    <!-- Place Order Button -->
+    <button class="btn-place" onclick="placeOrder()">
+      <span>PAY SECURELY</span>
+      <span class="place-amt" id="btn-amt">₹11</span>
+    </button>
+
+    <div class="order-notice">ℹ️ Orders once placed cannot be cancelled and are non-refundable.</div>
+
+
+  </div><!-- /bill-panel -->
+
+</div><!-- /page-wrap -->
+
+<!-- ─── ADD MORE ITEMS MODAL ──────────────────────────────────────────────── -->
+<div class="modal-overlay" id="addItemsModal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3>🛒 Add More Items</h3>
+      <button class="modal-close" onclick="closeAddItems()">✕</button>
+    </div>
+    <div class="modal-search">
+      <input type="text" id="menu-search" placeholder="Search items…" oninput="filterMenu(this.value)"/>
+    </div>
+    <div class="modal-items" id="menu-item-list"></div>
+    <div class="modal-footer">
+      <button class="btn-done" onclick="closeAddItems()">Done</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SUCCESS OVERLAY ───────────────────────────────────────────────────── -->
+<div class="overlay" id="successOverlay">
+  <div class="sbox">
+    <div class="sbox-icon">🎉</div>
+    <h2>Order Placed!</h2>
+    <p>Thank you for ordering from Le Cocoa Patisserie.<br>Your fresh treats are on their way! 🧁</p>
+    <div class="order-id" id="order-id">Order #LC-00000000</div><br/>
+    <a href="index.html" class="btn-home">Back to Home</a>
+  </div>
+</div>
+
+
+
+<!-- ─── SCRIPTS ───────────────────────────────────────────────────────────── -->
+<script src="java/app.js"></script>
+
+</body>
+</html>

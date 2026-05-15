@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Circular background -->
+  <circle cx="32" cy="32" r="32" fill="#fdf0f0"/>
+  <!-- Decorative ring -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#b87a55" stroke-width="1.5"/>
+  <!-- Letter L -->
+  <text x="18" y="47" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#e8a598" letter-spacing="1">L</text>
+</svg>

@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Le Cocoa Patisserie</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+  <link rel="stylesheet" href="css/file.css"/>
+  <style>
+    a.item { text-decoration: none; display: block; }
+    a.item p { color: var(--text-muted, #555); }
+    a.item:hover img { transform: scale(1.04); }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+
+    <div class="top-bar">Upto Rs. 200 OFF on the First Order &nbsp;·&nbsp; T&amp;C apply.</div>
+
+    <nav class="navbar">
+      <div class="logo">Le Cocoa Patisserie</div>
+
+      <ul class="nav-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="GUILT-FREE_INDULGENCE.html">Guilt-Free Indulgence</a></li>
+        <li><a href="#find-us">Find Us</a></li>
+        <li><a href="#contact-us">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button class="btn-order" onclick="window.location='le-cocoa-menu.html'">Order Online</button>
+        <button class="btn-dark" id="darkToggle" onclick="toggleDark()" title="Toggle Dark Mode">🌙</button>
+      </div>
+    </nav>
+
+  </header>
+  <!-- ===== END HEADER ===== -->
+
+  <!-- ===== MAIN ===== -->
+  <main>
+
+    <!-- ── Hero Slider ── -->
+    <div class="slider">
+      <div class="slides" id="slides">
+
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/7e/73/ba/7e73ba90cfc2357696d52abcbc220cac.jpg" alt="Chocolates"/>
+          <div class="slide-text">
+            <h1>So many ways to fall for chocolate!</h1>
+            <p>Our New Chocolate Range Is Now Live</p>
+            <button onclick="window.location='le-cocoa-menu.html'">Order Now</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/47/6c/fe/476cfe2c89ac01b908d09a1ae03f9d9c.jpg" alt="Cakes"/>
+          <div class="slide-text">
+            <h1>Freshly Baked Just for You!</h1>
+            <p>Explore Our Baked Collection</p>
+            <button onclick="window.location='le-cocoa-menu.html'">Order Now</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/16/e4/dc/16e4dc837c0b961dc0de6272340f89fc.jpg" alt="Pastries"/>
+          <div class="slide-text">
+            <h1>Delicious Treats Every Day!</h1>
+            <p>Visit Your Nearest Le Cocoa</p>
+            <button onclick="document.getElementById('find-us').scrollIntoView({behavior:'smooth'})">Find Us</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="dots" id="slider-dots">
+      <button class="active" onclick="go(0)"></button>
+      <button onclick="go(1)"></button>
+      <button onclick="go(2)"></button>
+    </div>
+
+    <!-- ── Scrolling Ticker ── -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>Fresh Sourdough</span><span>✦</span>
+        <span>Butter Croissants</span><span>✦</span>
+        <span>Artisan Baguettes</span><span>✦</span>
+        <span>Cinnamon Rolls</span><span>✦</span>
+        <span>Almond Tarts</span><span>✦</span>
+        <span>Pain au Chocolat</span><span>✦</span>
+        <span>Fresh Sourdough</span><span>✦</span>
+        <span>Butter Croissants</span><span>✦</span>
+        <span>Artisan Baguettes</span><span>✦</span>
+        <span>Cinnamon Rolls</span><span>✦</span>
+        <span>Almond Tarts</span><span>✦</span>
+        <span>Pain au Chocolat</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ── About Section ── -->
+    <section class="about" id="about">
+
+      <div class="top-text">
+        <h1>Food of The Gods, Freshly Baked!</h1>
+        <div class="divider">◆ ◆ ◆ ◆</div>
+        <p>Since 2004, we've been serving our guests the best quality treats,<br>
+           traditionally made and presented with care.</p>
+      </div>
+
+      <div class="three-col">
+        <div class="left-col">
+          <div class="feature">
+            <h3>Authentic Recipes</h3>
+            <p>Our products are based on traditional home-style recipes using fresh ingredients.</p>
+          </div>
+          <div class="feature">
+            <h3>Baked with Love</h3>
+            <p>Our passion for baking is poured into every recipe, serving smiles on a plate every day.</p>
+          </div>
+        </div>
+
+        <div class="center-img">
+          <img src="https://i.pinimg.com/1200x/dc/0f/5a/dc0f5aa43413f3b9ef47e7e026d7a103.jpg" alt="Le Cocoa Patisserie"/>
+        </div>
+
+        <div class="right-col">
+          <div class="feature">
+            <h3>Committed to Quality</h3>
+            <p>From our ingredients to our kitchen operations &amp; guest services, we always prioritize quality.</p>
+          </div>
+          <div class="feature">
+            <h3>Honestly Priced</h3>
+            <p>We constantly strive to offer the best products at the right prices.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── Products Section ── -->
+    <section class="products" id="products">
+
+      <div class="heading">
+        <h1>Our Products</h1>
+        <div class="divider">◆ ◆ ◆ ◆</div>
+      </div>
+
+      <div class="grid">
+        <a href="le-cocoa-menu.html#cakes" class="card">
+          <img src="https://i.pinimg.com/736x/c9/91/49/c99149989c852bdb7066fb252ec06598.jpg" alt="Cakes"/>
+          <p>Cakes</p>
+        </a>
+        <a href="le-cocoa-menu.html#brownies" class="card">
+          <img src="https://i.pinimg.com/1200x/c6/96/dd/c696dd30466628c9501d0c096b2d4a7b.jpg" alt="Brownies"/>
+          <p>Brownies</p>
+        </a>
+        <a href="le-cocoa-menu.html#tarts" class="card">
+          <img src="https://i.pinimg.com/736x/52/4f/84/524f843b4a26e54a1ef4a7b111986fc0.jpg" alt="Tarts"/>
+          <p>Tarts</p>
+        </a>
+        <a href="le-cocoa-menu.html#waffles" class="card">
+          <img src="https://i.pinimg.com/1200x/da/7c/5e/da7c5e5ba29ff74ce3663fa7e1d04333.jpg" alt="Waffles"/>
+          <p>Waffles</p>
+        </a>
+
+        <!-- Hidden — shown after clicking View More -->
+        <a href="le-cocoa-menu.html#biscuits" class="card hidden">
+          <img src="https://i.pinimg.com/1200x/b6/0e/50/b60e5002b1561360eb989cd13ffb6a9c.jpg" alt="Biscuits & Cookies"/>
+          <p>Biscuits, Cookies &amp; Crackers</p>
+        </a>
+        <a href="le-cocoa-menu.html#breads" class="card hidden">
+          <img src="https://i.pinimg.com/1200x/58/f1/7a/58f17a55f9a71c6cdbfadf1277b27c3e.jpg" alt="Breads"/>
+          <p>Breads</p>
+        </a>
+        <a href="le-cocoa-menu.html#pancakes" class="card hidden">
+          <img src="https://i.pinimg.com/736x/29/ef/6b/29ef6bd50afe7031fc751efa79404e5f.jpg" alt="Pancakes & Pudding"/>
+          <p>Pancakes &amp; Pudding</p>
+        </a>
+        <a href="le-cocoa-menu.html#croissants" class="card hidden">
+          <img src="https://i.pinimg.com/1200x/cf/9b/af/cf9bafa8f904bb4c2aacf06cebf46331.jpg" alt="Croissant & Muffins"/>
+          <p>Croissant &amp; Muffins</p>
+        </a>
+      </div>
+
+      <div class="view-more-wrap">
+        <button class="btn-view-more" id="viewMoreBtn" onclick="showMore()">View More</button>
+      </div>
+
+    </section>
+
+    <!-- ── Hamper Section ── -->
+    <section class="banner" id="Hamper">
+      <div class="banner-text">
+        <h1>Packed with love &amp;<br>all your favourites!</h1>
+        <div class="dots">◆ ◆ ◆ ◆</div>
+        <p>Now gift your loved ones our special hampers curated with our signature bakery products.</p>
+      </div>
+
+      <div class="banner-image">
+          <img src="https://i.pinimg.com/736x/2a/fc/d0/2afcd0d21fd4e7fab6de42d5eda00534.jpg" alt="Gift Hamper"/>
+      </div>
+    </section>
+
+    <div class="divider2"></div>
+
+    <!-- ── Tea-Time Section ── -->
+    <section class="tea-section">
+      <div class="media-box">
+        <div class="gold-border">
+          <img src="https://i.pinimg.com/736x/47/50/b0/4750b0852c6c22105b1271e8e59cc5f1.jpg" alt="Tea Time Cake" class="media-img"/>
+        </div>
+      </div>
+      <div class="text-box">
+        <h2>Tea-Time Delights</h2>
+        <div class="gold-dots">◆ ◆ ◆ ◆</div>
+        <p>Pick the perfect companion for your tea (or coffee!) from a range of tea cakes &amp; more.</p>
+        <a href="le-cocoa-menu.html" class="btn-know">Know More</a>
+      </div>
+    </section>
+
+    <!-- ── Best Sellers ── -->
+    <section class="bestsellers">
+
+      <div class="heading">
+        <h1>Our Best-Sellers</h1>
+        <div class="divider">◆ ◆ ◆ ◆</div>
+      </div>
+
+      <div class="grid">
+        <a href="le-cocoa-menu.html#cakes" class="item">
+          <img src="https://i.pinimg.com/1200x/06/75/9a/06759a925dea119b5beffce4faf5ff11.jpg" alt="Mango Cheese Cake"/>
+          <p>Mango Cheese Cake</p>
+        </a>
+        <a href="le-cocoa-menu.html#brownies" class="item">
+          <img src="https://i.pinimg.com/1200x/b2/2c/25/b22c2539c30e31e607def95f969446af.jpg" alt="Ice Cream Bliss Brownie"/>
+          <p>Ice Cream Bliss Brownie</p>
+        </a>
+        <a href="le-cocoa-menu.html#tarts" class="item">
+          <img src="https://i.pinimg.com/736x/25/1d/98/251d9833ff3766a55c94e2a1924d6f49.jpg" alt="Pistachio Tart"/>
+          <p>Pistachio Tart</p>
+        </a>
+        <a href="le-cocoa-menu.html#waffles" class="item">
+          <img src="https://i.pinimg.com/736x/ba/f8/3e/baf83e425cd0dcf317515063c640595c.jpg" alt="Maple Waffle"/>
+          <p>Maple Waffle</p>
+        </a>
+        <a href="le-cocoa-menu.html#biscuits" class="item">
+          <img src="https://i.pinimg.com/1200x/a3/d9/dc/a3d9dc83541551d639ea9d0780bb456a.jpg" alt="Ragi Crackers"/>
+          <p>Ragi Crackers</p>
+        </a>
+        <a href="le-cocoa-menu.html#breads" class="item">
+          <img src="https://i.pinimg.com/736x/82/14/3f/82143f8a14d6388a5cd090ccc471c9bd.jpg" alt="Bagel Bread"/>
+          <p>Bagel Bread</p>
+        </a>
+        <a href="le-cocoa-menu.html#pancakes" class="item">
+          <img src="https://i.pinimg.com/736x/94/24/f5/9424f520b819998f2b354bb1f629c3eb.jpg" alt="Berry Cheese Pudding"/>
+          <p>Berry Cheese Pudding</p>
+        </a>
+        <a href="le-cocoa-menu.html#croissants" class="item">
+          <img src="https://i.pinimg.com/1200x/48/b3/b5/48b3b5b450bbd53f42772aa0eb5554e5.jpg" alt="Blueberry Crumble Muffin"/>
+          <p>Blueberry Crumble Muffin</p>
+        </a>
+      </div>
+
+    </section>
+
+    <!-- ── Promo Section ── -->
+    <section class="promo-section">
+      <div class="cart-illustration">❤️ 👍</div>
+      <div class="promo-content">
+        <h2 class="promo-title">Like Our Products?</h2>
+        <div class="promo-divider">◆ ◆ ◆ ◆</div>
+        <p class="promo-text">
+          Treat yourself to your favourite Le Cocoa products or surprise your loved ones with an edible gift.
+        </p>
+        <a href="le-cocoa-menu.html" class="order-btn">Order Online</a>
+      </div>
+    </section>
+
+    <!-- ── Reviews Section ── -->
+    <section class="reviews-section">
+
+      <div class="reviews-heading">
+        <h2>What Our Customers Say</h2>
+        <div class="dots">◆ ◆ ◆ ◆</div>
+        <p>Real reviews from our happy customers 🍰</p>
+      </div>
+
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Absolutely loved the brownies! They were so fudgy and rich. Will definitely be ordering again very soon!"</p>
+          <div class="reviewer">
+            <div class="avatar">R</div>
+            <div class="reviewer-info"><h4>Rohit Sharma</h4><span>Delhi</span></div>
+          </div>
+        </div>
+
+        <div class="review-card featured">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"The custom birthday cake was a showstopper! Everyone at the party was amazed by both the design and the taste. Best bakery ever!"</p>
+          <div class="reviewer">
+            <div class="avatar">R</div>
+            <div class="reviewer-info"><h4>Rahul Mehta</h4><span>Mumbai</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Ordered the hamper as a gift and my friend was delighted. The packaging was beautiful and everything tasted amazing!"</p>
+          <div class="reviewer">
+            <div class="avatar">A</div>
+            <div class="reviewer-info"><h4>Ananya Gupta</h4><span>Bangalore</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★☆</div>
+          <p class="review-text">"The waffles were crispy and perfectly sweet. Great ambience in the cafe too. A lovely spot to spend an afternoon!"</p>
+          <div class="reviewer">
+            <div class="avatar">S</div>
+            <div class="reviewer-info"><h4>Sanjay Patel</h4><span>Pune</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"The tiramisu is out of this world! I have tried many places but nothing comes close to Le Cocoa's version. Pure perfection."</p>
+          <div class="reviewer">
+            <div class="avatar">N</div>
+            <div class="reviewer-info"><h4>Neha Kapoor</h4><span>Hyderabad</span></div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Fast delivery, fresh products and excellent customer service. The pastries were still warm when they arrived. Highly recommend!"</p>
+          <div class="reviewer">
+            <div class="avatar">K</div>
+            <div class="reviewer-info"><h4>Karan Joshi</h4><span>Chennai</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="overall-rating">
+        <div class="rating-number">4.9</div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-label">Based on 2,400+ reviews</div>
+      </div>
+
+    </section>
+
+    <!-- ── Find Us Section ── -->
+    <section class="findus" id="find-us">
+
+      <div class="heading">
+        <h1>Find Us</h1>
+        <div class="divider">◆ ◆ ◆ ◆</div>
+        <p>Visit us at any of our locations — we'd love to serve you!</p>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search your city..." onkeyup="filterCards()"/>
+        <button onclick="filterCards()">🔍 Search</button>
+      </div>
+
+      <div class="locations" id="locationGrid">
+
+        <div class="loc-card" data-city="delhi">
+          <div class="loc-icon">📍</div>
+          <h3>New Delhi</h3>
+          <p>12, Connaught Place, New Delhi – 110001</p>
+          <p class="hours">⏰ Mon–Sun: 9am – 10pm</p>
+          <p class="phone">📞 +91 98100 00001</p>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">View on Map</a>
+        </div>
+
+        <div class="loc-card" data-city="mumbai">
+          <div class="loc-icon">📍</div>
+          <h3>Mumbai</h3>
+          <p>45, Bandra West, Mumbai – 400050</p>
+          <p class="hours">⏰ Mon–Sun: 9am – 10pm</p>
+          <p class="phone">📞 +91 98200 00002</p>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">View on Map</a>
+        </div>
+
+        <div class="loc-card" data-city="bangalore">
+          <div class="loc-icon">📍</div>
+          <h3>Bangalore</h3>
+          <p>88, Indiranagar, Bangalore – 560038</p>
+          <p class="hours">⏰ Mon–Sun: 9am – 10pm</p>
+          <p class="phone">📞 +91 98300 00003</p>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">View on Map</a>
+        </div>
+
+        <div class="loc-card" data-city="pune">
+          <div class="loc-icon">📍</div>
+          <h3>Pune</h3>
+          <p>23, Koregaon Park, Pune – 411001</p>
+          <p class="hours">⏰ Mon–Sun: 9am – 10pm</p>
+          <p class="phone">📞 +91 98400 00004</p>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">View on Map</a>
+        </div>
+
+        <div class="loc-card" data-city="hyderabad">
+          <div class="loc-icon">📍</div>
+          <h3>Hyderabad</h3>
+          <p>56, Jubilee Hills, Hyderabad – 500033</p>
+          <p class="hours">⏰ Mon–Sun: 9am – 10pm</p>
+          <p class="phone">📞 +91 98500 00005</p>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">View on Map</a>
+        </div>
+
+        <div class="loc-card" data-city="chennai">
+          <div class="loc-icon">📍</div>
+          <h3>Chennai</h3>
+          <p>34, Anna Nagar, Chennai – 600040</p>
+          <p class="hours">⏰ Mon–Sun: 9am – 10pm</p>
+          <p class="phone">📞 +91 98600 00006</p>
+          <a href="https://maps.google.com" target="_blank" class="map-btn">View on Map</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Contact Us Section ── -->
+    <section class="contactus" id="contact-us">
+
+      <div class="heading">
+        <h1>Contact Us</h1>
+        <div class="divider">◆ ◆ ◆ ◆</div>
+        <p>Have a question or feedback? We'd love to hear from you!</p>
+      </div>
+
+      <div class="contact-wrapper">
+
+        <div class="contact-info">
+          <div class="info-card">
+            <span>📞</span>
+            <div><h4>Phone</h4><p>+91 8182-881881</p></div>
+          </div>
+          <div class="info-card">
+            <span>✉️</span>
+            <div><h4>Email</h4><p>contact@lecocoa.in</p></div>
+          </div>
+          <div class="info-card">
+            <span>📍</span>
+            <div><h4>Head Office</h4><p>12, Connaught Place,<br>New Delhi – 110001</p></div>
+          </div>
+          <div class="info-card">
+            <span>⏰</span>
+            <div><h4>Working Hours</h4><p>Mon – Sun: 9am – 10pm</p></div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank">📘 Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank">📸 Instagram</a>
+            <a href="https://x.com/" target="_blank">🐦 Twitter</a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <input type="text" placeholder="Your Name"/>
+          <input type="email" placeholder="Your Email"/>
+          <input type="text" placeholder="Subject"/>
+          <textarea rows="5" placeholder="Your Message..."></textarea>
+          <button class="send-btn" onclick="alert('Message sent! We will get back to you soon. 🍰')">Send Message</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <!-- ===== END MAIN ===== -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <h2 class="footer-logo">Le Cocoa Patisserie</h2>
+    <p class="footer-tagline">Food of The Gods, Freshly Baked Since 2004.</p>
+    <nav class="footer-nav">
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="GUILT-FREE_INDULGENCE.html">Guilt-Free Indulgence</a>
+      <a href="hampers.html">Hampers</a>
+      <a href="#find-us">Find Us</a>
+      <a href="#contact-us">Contact Us</a>
+    </nav>
+    <div class="footer-divider">◆ ◆ ◆ ◆</div>
+    <p class="footer-copy">&copy; 2026 Le Cocoa Patisserie. All Rights Reserved.</p>
+  </footer>
+  <!-- ===== END FOOTER ===== -->
+
+  <script src="java/index.js"></script>
+
+</body>
+</html>
